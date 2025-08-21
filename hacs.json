@@ -1,6 +1,8 @@
 {
   "name": "MyFitnessPal Calorie Sensor",
   "country": "ALL",
-  "domains": ["sensor"],
+  "domains": [
+    "mfp_calorie_sensor"
+  ],
   "render_readme": true
 }

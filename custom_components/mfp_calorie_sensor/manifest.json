@@ -1,14 +1,23 @@
 {
   "domain": "mfp_calorie_sensor",
   "name": "MyFitnessPal Calorie Sensor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "documentation": "https://github.com/yourusername/hacs-mfp-calorie-sensor",
   "requirements": [
     "myfitnesspal==1.16.6",
-    "pytz==2024.1"
+    "beautifulsoup4>=4.12.0",
+    "lxml>=4.9.0",
+    "requests>=2.31.0",
+    "pytz>=2024.1"
   ],
-  "codeowners": ["@yourusername"],
+  "codeowners": [
+    "@yourusername"
+  ],
   "integration_type": "hub",
   "iot_class": "cloud_polling",
-  "config_flow": true
+  "config_flow": true,
+  "loggers": [
+    "mfp_calorie_sensor",
+    "myfitnesspal"
+  ]
 }
